@@ -423,7 +423,7 @@ pokud je zaškrtnuté pole „date is range“, jde o konečné datum</td>
 
 <td>KEYWORDS</td>
 
-<td>Neomezený počet, nijak se neověřují, nové pole přidat buď enterem nebo pomocí tlačítka ‚add‘</td>
+<td>Vybrat ze seznamu. Kliknutím na ikonku šipky se seznam aktualizuje.</td>
 
 <td>emlo</td>
 
