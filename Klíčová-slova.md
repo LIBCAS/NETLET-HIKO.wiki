@@ -1,0 +1,1 @@
+Klíčové slovo v angličtině je povinné, v češtině volitelné.
