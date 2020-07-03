@@ -517,7 +517,9 @@ pokud je zaškrtnuté pole „date is range“, jde o konečné datum</td>
 <td>RELATED RESOURCE NAME</td>
 
 <td>Název odkazovaného zdroje, např. ‚Printed copy (Tamizey de Larroque) on the Internet Archive‘,  
-propojené s následujícím polem pro url, novou dvojici přidat pomocí tlačítka ‚add‘</td>
+propojené s následujícím polem pro url.
+Novou dvojici přidat pomocí tlačítka ‚add‘.
+</td>
 
 <td>emlo</td>
 
@@ -528,7 +530,7 @@ propojené s následujícím polem pro url, novou dvojici přidat pomocí tlač�
 <td>RELATED RESOURCE URL</td>
 
 <td>Celá permanentní URL odkazovaného zdroje letter (včetně protokolu – https atd.),  
-propojené s předcházejícím polem pro název</td>
+propojené s předcházejícím polem pro název. Není povinné, pokud jde např. o tištěnou kopii.</td>
 
 <td>emlo</td>
 
