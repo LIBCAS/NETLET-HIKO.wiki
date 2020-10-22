@@ -239,6 +239,24 @@ pokud je zaškrtnuté pole „date is range“, jde o konečné datum</td>
 <td>emlo</td>
 
 </tr>
+<tr>
+
+<td>RECIPIENT AS MARKED</td>
+
+<td>Jméno příjemce tak, jak je uvedené v dopise</td>
+
+<td>emlo</td>
+
+</tr>
+<tr>
+
+<td>RECIPIENT SALUTATION</td>
+
+<td>Oslovení příjemce tak, jak je uvedené v dopise</td>
+
+<td>emlo</td>
+
+</tr>
 
 <tr>
 
