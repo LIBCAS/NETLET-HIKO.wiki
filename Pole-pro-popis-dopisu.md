@@ -254,7 +254,7 @@ pokud je zaškrtnuté pole „date is range“, jde o konečné datum</td>
 
 <td>Oslovení příjemce tak, jak je uvedené v dopise</td>
 
-<td>emlo</td>
+<td>ne</td>
 
 </tr>
 
