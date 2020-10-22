@@ -126,7 +126,7 @@ pokud je zaškrtnuté pole „date is range“, jde o konečné datum</td>
 
 <tr>
 
-<td>APPROX. DATE</td>
+<td>APPROXIMATE DATE</td>
 
 <td>zaškrtnout, pokud je datum jen přibližné</td>
 
