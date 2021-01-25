@@ -581,7 +581,18 @@ propojené s předcházejícím polem pro název. Není povinné, pokud jde nap�
 
 <td>MS MANIFESTATION</td>
 
-<td>Vybrat ze seznamu.</td>
+<td>
+Vybrat ze seznamu:
+
+
+* Extract (E)
+* MS Copy (S)    
+* MS Draft (D)            
+* MS Letter (ALS)           
+* Other (O)       
+* Printed (P)     
+             
+</td>
 
 <td>emlo</td>
 
@@ -591,7 +602,20 @@ propojené s předcházejícím polem pro název. Není povinné, pokud jde nap�
 
 <td>DOCUMENT TYPE</td>
 
-<td>Vybrat ze seznamu.</td>
+<td>
+Vybrat ze seznamu:
+
+
+* Calling Card
+* Greeting Card
+* Invitation Card
+* Letter
+* Picture postcard
+* Postcard
+* Telegram
+* Visiting Card
+
+</td>
 
 <td>ne</td>
 
@@ -601,7 +625,16 @@ propojené s předcházejícím polem pro název. Není povinné, pokud jde nap�
 
 <td>PRESERVATION</td>
 
-<td>Vybrat ze seznamu.</td>
+<td>
+Vybrat ze seznamu:
+
+* carbon copy
+* copy
+* draft
+* original
+* photocopy
+
+</td>
 
 <td>ne</td>
 
@@ -611,7 +644,13 @@ propojené s předcházejícím polem pro název. Není povinné, pokud jde nap�
 
 <td>TYPE OF COPY</td>
 
-<td>Vybrat ze seznamu.</td>
+<td>
+Vybrat ze seznamu:
+
+* handwritten
+* typewritten
+
+</td>
 
 <td>ne</td>
 
