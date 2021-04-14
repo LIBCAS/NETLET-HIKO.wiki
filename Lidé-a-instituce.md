@@ -4,4 +4,6 @@ Celé jméno osoby se generuje automaticky ve formě Příjmení, Jméno – fun
 
 Emlo pro primární formu jména vychází z národního jazyka.
 
+Profese se načítají v primárním jazyce korespondence.
+
 Pro zadání instituce je potřeba vybrat 'Typ'.
