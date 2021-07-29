@@ -436,6 +436,12 @@
             <td>EMLO</td>
         </tr>
         <tr>
+            <td>Copyright</td>
+            <td>
+            </td>
+            <td>ne</td>
+        </tr>
+        <tr>
             <td>DESCRIPTION</td>
             <td>Kliknutím na ikonku se na základě vyplněných údajů vygeneruje název dopisu, který je potřeba zkontrolovat. Je to název, který se bude zobrazovat návštěvníkům v detailu dopisu. Forma je „DD. MM. YYYY Autor (Origin) to Recipient (Destination)“, např. 16. 3. 1992 Schaller, Klaus (Bochum) to Blekastad, Milada (Oslo)</td>
             <td>ne</td>
