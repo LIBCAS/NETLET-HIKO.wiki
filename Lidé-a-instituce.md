@@ -7,3 +7,5 @@ Emlo pro primární formu jména vychází z národního jazyka.
 Profese se načítají v primárním jazyce korespondence.
 
 Pro zadání instituce je potřeba vybrat 'Typ'.
+
+Gender se v emlo uvádí prvním písmenem.
