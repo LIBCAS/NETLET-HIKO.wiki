@@ -438,6 +438,7 @@
         <tr>
             <td>Copyright</td>
             <td>
+Určené např. pro data převzaté odjinud, vyplnit libovolně, 
             </td>
             <td>ne</td>
         </tr>
