@@ -1,4 +1,5 @@
 ### Obsah
+* [Instalace]
 * [Pole pro popis dopisů](https://github.com/JarkaP/hiko/wiki/Pole-pro-popis-dopisu)
 * [Obrazové přílohy](https://github.com/JarkaP/hiko/wiki/Obrazov%C3%A9-p%C5%99%C3%ADlohy)
 * [Místa](https://github.com/JarkaP/hiko/wiki/M%C3%ADsta)
