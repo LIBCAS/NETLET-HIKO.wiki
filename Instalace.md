@@ -1,3 +1,5 @@
+## Instalace
+
 Po stažení a rozbalení aktuálního [release](https://github.com/LIBCAS/hiko/releases/) je třeba:
 
 * nainstalovat php závislosti
@@ -10,7 +12,7 @@ composer install
 composer install --no-dev
 ```
 
-* vytvořit .env soubor a po vzoru .env.example doplnit konfiguraci
+* vytvořit .env soubor a po vzoru .env.example doplnit [konfiguraci](#konfigurace)
 
 * vygenerovat APP_KEY
 
@@ -57,6 +59,16 @@ User::factory()->create([
 
 ***
 
-Podrobnější informace o konfiguraci jsou dostupné v [dokumentaci Laravelu 8](https://laravel.com/docs/8.x/configuration)
+## Konfigurace
+
+Podrobnější informace o konfiguraci jsou dostupné v [dokumentaci Laravelu 8](https://laravel.com/docs/8.x/configuration).
+
+GEONAMES_USERNAME lze vygenerovat na [http://www.geonames.org/login](http://www.geonames.org/login).
+
+SHOW_WATERMARK nastavuje, zda se ve veřejném api zobrazí vodoznaky.
+
+MAIN_CHARACTER_ID je id identity. Pokud je nastavené, je možné pak exportovat dopisy určené pro tuto osobu nebo odeslané touto osobou.
+
+METADATA_DEFAULT_LOCALE pro defaultní jazyk metadat.
 
 
