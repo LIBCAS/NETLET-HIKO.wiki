@@ -71,4 +71,4 @@ MAIN_CHARACTER_ID je id identity. Pokud je nastavené, je možné pak exportovat
 
 METADATA_DEFAULT_LOCALE pro defaultní jazyk metadat.
 
-
+Do složky storage/app/public/watermark je třeba nahrát vlastní vodoznak pojmenovaný logo.png (ve složce public je umístěné generické logo watermark-sample.png).
