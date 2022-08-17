@@ -6,5 +6,4 @@
 * [Lidé a instituce](https://github.com/JarkaP/hiko/wiki/Lid%C3%A9-a-instituce)
 * [Místa uložení](https://github.com/JarkaP/hiko/wiki/M%C3%ADsta-ulo%C5%BEen%C3%AD)
 * [Klíčová slova](https://github.com/JarkaP/hiko/wiki/Kl%C3%AD%C4%8Dov%C3%A1-slova)
-* [Profese](https://github.com/JarkaP/hiko/wiki/Profese)
 
