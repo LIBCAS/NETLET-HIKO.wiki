@@ -1,1 +1,1 @@
-Zatím společné, dá se vyplnit pouze název, slouží pak při vkládání dopisů jako nápověda (ale nejsou s dopisy propojené).
+Lze vyplnit pouze název, slouží při vkládání dopisů pouze jako nápověda, místa uložení pak nejsou s dopisy propojené.
