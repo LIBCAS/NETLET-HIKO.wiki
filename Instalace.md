@@ -12,7 +12,7 @@ composer install
 composer install --no-dev
 ```
 
-* vytvořit .env soubor a po vzoru .env.example doplnit [konfiguraci](#konfigurace)
+* vytvořit .env soubor a po vzoru .env.example doplnit [konfiguraci](#konfigurace) včetně připojení k databázi
 
 * vygenerovat APP_KEY
 
@@ -24,6 +24,12 @@ php artisan key:generate
 
 ```sh
 php artisan migrate
+```
+
+Pokud už není vytvořený symlink mezi složkou public a storage, je potřeba ho vytvořit pomocí následujícího příkazu
+
+```sh
+php artisan storage:link
 ```
 
 ***
@@ -47,17 +53,17 @@ npm run production
 php artisan tinker
 ```
 
-* a vložením kódu s údaji o administrátorovi (defaultní heslo, které je poté třeba změnit už v administračním rozhraní, je 'password')
+* a vložením kódu s údaji o administrátorovi
+
 
 ```sh
-User::factory()->create([
-    'name' => 'Jméno',
-    'email' => 'email@example.com',
-    'role' => 'admin',
-]);
+$user = new User();
+$user->password = Hash::make('pozadovane-heslo');
+$user->email = 'email@example.com';
+$user->name = 'Jméno';
+$user->role = 'admin';
+$user->save();
 ```
-
-***
 
 ## Konfigurace
 
@@ -72,3 +78,5 @@ MAIN_CHARACTER_ID je id identity. Pokud je nastavené, je možné pak exportovat
 METADATA_DEFAULT_LOCALE pro defaultní jazyk metadat.
 
 Do složky storage/app/public/watermark je třeba nahrát vlastní vodoznak pojmenovaný logo.png (ve složce public je umístěné generické logo watermark-sample.png).
+
+Server by měl být nastavený tak, aby dotazy směřoval na public/index.php.
