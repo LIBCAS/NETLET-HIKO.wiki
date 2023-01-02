@@ -1,3 +1,7 @@
+Softwarové řešení HIKO je možné provozovat jako webovou aplikaci pro shromažďování metadat historické korespondence, jejich další analýzu z hlediska prosopografického, geografického, jazykového, apod. a pro přípravu dat k vizualizaci korespondenčních sítí. Toto řešení je zaměřené na korespondenci významných historických osobností a vychází ze standardů struktury popisu používaných na mezinárodní úrovni, např. v databázi EMLO - Early Modern Letters Online provozované na univerzitě v Oxfordu http://emlo.bodleian.ox.ac.uk/. Při vývoji bylo zohledněno také napojení na portál https://historicka-korespondence.cz/. Nové softwarové řešení přináší vyšší stupeň provázanosti metadat, skenů a případně i fulltextů zpracovávané korespondence a rovněž umožňuje využití vizualizačních nástrojů a nástrojů pro analýzu korespondenčních sítí.
+
+
+
 ### Obsah
 * [Instalace](https://github.com/LIBCAS/hiko/wiki/Instalace)
 * [Pole pro popis dopisů](https://github.com/JarkaP/hiko/wiki/Pole-pro-popis-dopisu)
