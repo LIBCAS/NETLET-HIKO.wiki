@@ -31,6 +31,11 @@ Pokud už není vytvořený symlink mezi složkou public a storage, je potřeba 
 ```sh
 php artisan storage:link
 ```
+Pokud chybí stále některé obrázky, vytvořte symbolický odkaz ručně pomocí tohoto příkazu
+
+```sh
+ln -s /site.com/storage/app/public/ /site.com/hiko/public/storage
+```
 
 ***
 
