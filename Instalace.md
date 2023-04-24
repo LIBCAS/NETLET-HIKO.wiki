@@ -34,7 +34,7 @@ php artisan storage:link
 Pokud chybí stále některé obrázky, vytvořte symbolický odkaz ručně pomocí tohoto příkazu
 
 ```sh
-ln -s /site.com/storage/app/public/ /site.com/hiko/public/storage
+ln -s /site.com/storage/app/public/ /site.com/public/storage
 ```
 
 ***
