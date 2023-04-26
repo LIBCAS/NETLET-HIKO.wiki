@@ -76,6 +76,8 @@ Podrobnější informace o konfiguraci jsou dostupné v [dokumentaci Laravelu 8]
 
 GEONAMES_USERNAME lze vygenerovat na [http://www.geonames.org/login](http://www.geonames.org/login).
 
+GEONAMES_USERNAME je uživatelské jméno, které můžete získat registrací zdarma na webových stránkách GeoNames. GeoNames je geografická databáze, která poskytuje různá geografická data, jako jsou názvy míst, geografické souřadnice a data o nadmořské výšce. API GeoNames lze použít k přístupu k těmto datům a získání informací o různých místech. K použití API GeoNames musíte předávat své uživatelské jméno (tj. GEONAMES_USERNAME) jako parametr v API požadavcích. Účelem uživatelského jména je sledovat využití API a omezit přístup k API pouze na registrované uživatele.
+
 SHOW_WATERMARK nastavuje, zda se ve veřejném api zobrazí vodoznaky.
 
 MAIN_CHARACTER_ID je id identity. Pokud je nastavené, je možné pak exportovat dopisy určené pro tuto osobu nebo odeslané touto osobou.
