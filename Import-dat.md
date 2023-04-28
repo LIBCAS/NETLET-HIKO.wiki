@@ -1,3 +1,6 @@
+Path for .json files: 
+`/storage/app/imports`
+
 Display an inspiring quote
 `artisan inspire`
 
