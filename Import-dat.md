@@ -19,7 +19,7 @@ Import identities
 Import letters
 `artisan hiko:import-letters`
 
-Import letters
+Import media
 `artisan hiko:import-media`
 
 Regenerate locations 
