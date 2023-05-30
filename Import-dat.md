@@ -5,6 +5,7 @@ Path for .json files:
 `php artisan hiko:import-letters`
 
 [Stáhnout příklad letter.json (zip)](https://github.com/LIBCAS/hiko/files/11597796/letter.json.zip)
+
 [Stáhnout příklad letter.csv (zip)](https://github.com/LIBCAS/hiko/files/11597843/letters.csv.zip)
 
 Následující tabulka obsahuje dokumentaci pro vytváření JSON souborů pro import:
