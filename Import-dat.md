@@ -68,7 +68,7 @@ status | Status | text | Status. Možné hodnoty: publish = Veřejný dopis, dra
 keywords | Klíčová slova | array | Klíčová slova. ID klíčových slov (primary keys) (např.: [2,3]) | empty
 l_author | Autor | int | ID autora (primary key). Např.: 3404 | null
 recipient | Příjemce | int | ID příjemce (primary key). Např.: 1304 | null 
-authors_meta | Meta autora a příjemce | array | | null
+authors_meta | Meta autora a příjemce | object | | null
 authors_meta.id | ID | int | Meta autora (ID autora (primary keys)). Např.: 3404. | null
 authors_meta.marked | Označení | text | Meta autora (Označení autora použité v dopise) | null
 authors_meta.salutation | Oslovení | text | Meta autora (Oslovení autora použité v dopise) | null
