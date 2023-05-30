@@ -61,7 +61,7 @@ languages | Jazyky | text | Jazyky. Zadejte názvy jazyků oddělené středník
 notes_private | Soukromé poznámky | longtext | Poznámka pro zpracovatele. | null
 notes_public | Veřejné poznámky | longtext | Veřejná poznámka. | null
 status | Status | text | Status. Možné hodnoty: publish = Veřejný dopis, draft = Soukromý dopis. | null 
-keywords | Klíčová slova | pole | Klíčová slova. ID klíčových slov (primary keys) (např.: [2,3]). | empty
+keywords | Klíčová slova | array | Klíčová slova. ID klíčových slov (primary keys) (např.: [2,3]). | empty
 l_author | Autor | int | Autor. ID autora (primary key) (např.: 3404). | null
 recipient | Příjemce | int | Příjemce. ID příjemce (primary key) (např.: 1304). | null 
 authors_meta | Meta autora a příjemce | array | Meta autora a příjemce. | null
