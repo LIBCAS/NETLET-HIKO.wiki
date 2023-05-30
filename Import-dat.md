@@ -74,7 +74,7 @@ places_meta.type | Typ | text | Typ místa odeslání. Možné hodnoty: origin =
 places_meta.marked | Označení | text | Jméno použité v dopise | null
 places_meta.id | ID | int | Místo určení. ID místa určení (primary keys) (např.: 2). | null
 places_meta.type | Typ | text | Typ místa určení. Možné hodnoty: destination = Místo určení. | null
-places_meta.marked | Označení | text | Jméno použité v dopise
+places_meta.marked | Označení | text | Jméno použité v dopise | null
 
 Import keywords 
 `artisan hiko:import-keyword`
