@@ -80,6 +80,31 @@ places_meta.id | ID | int | Meta místa (Místo určení). ID místa určení (p
 places_meta.type | Typ | text | Meta místa (Typ místa určení). Možné hodnoty: destination = Místo určení. | null
 places_meta.marked | Označení | text | Meta místa (Označení místa určení) | null
 
+## Import identities
+`php artisan hiko:import-identities`
+
+[Stáhnout příklad person.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11598451/person.json.zip)
+
+[Stáhnout příklad person.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11598461/person.csv.zip)
+
+Pole | Nazev | Typ | Popis | Výchozí hodnota
+-- | -- | -- | -- | --
+created_at | Vytvoreno | timestamp | Datum a čas vytvoření záznamu. | "0000-00-00 00:00:00"
+updated_at | Aktualizováno | timestamp | Datum a čas poslední aktualizace záznamu. | "0000-00-00 00:00:00"
+name | Jméno | varchar(255) | Jméno osoby nebo instituce. | Prázdné
+surname | Příjmení | varchar(255) | Příjmení osoby nebo název instituce. Pokud se jedná o instituci, mělo by být stejné jako jméno. | null
+forename | Křestní jméno | varchar(255) | Křestní jméno osoby nebo null, pokud se jedná o instituci. | null
+birth_year | Rok narození | varchar(255) | Datum narození osoby. Např.: 1990, 2001, 2023. | null
+death_year | Rok úmrtí | varchar(255) | Datum úmrtí osoby. Např.: 1990, 2001, 2023. | null
+note | Poznámka | text | Textová poznámka. | null
+viaf_id | VIAF ID | varchar(255) | Identifikační číslo VIAF. | null
+nationality | Národnost | varchar(255) | Národnost osoby. | null
+alternative_names | Alternativní jména | longtext | Alternativní jména oddělená středníkem. | null
+gender | Pohlaví | varchar(255) | Možné hodnoty: M = muž (male), F = žena (female). | null
+type | Typ | varchar(255) | Možné hodnoty: person = osoba (Human), institution = instituce (Institution). | null
+profession_short | Kategorie profesí | int | ID kategorie profesí (primární klíč). | null
+profession_detailed | Profese | int | ID profese (primární klíč). | null
+
 Import keywords 
 `artisan hiko:import-keyword`
 
@@ -91,9 +116,6 @@ Import professions
 
 Import places
 `artisan hiko:import-places`
-
-Import identities
-`artisan hiko:import-identities`
 
 Import media
 `artisan hiko:import-media`
