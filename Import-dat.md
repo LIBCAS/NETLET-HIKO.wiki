@@ -50,7 +50,7 @@ copies.repository | Repozitář | longtext | Repozitář (pokud není uvedeno, h
 copies.archive | Archiv | longtext | např.: Literární archiv Památníku národního písemnictví | null
 copies.collection | Kolekce | longtext | např.: Táborský František | null
 copies.signature | Podpis | longtext | např.: kp - Z. Wirth | null
-copies.location_note | Poznámka o místě | longtext | např.: | null
+copies.location_note | Poznámka o místě | longtext | | null
 related_resources | Související zdroje | object | Související zdroje. | null
 related_resources.title | Název | longtext | Jméno. | null
 related_resources.link | Odkaz | longtext | URL. | null
