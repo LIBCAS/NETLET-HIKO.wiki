@@ -14,29 +14,29 @@ Pole | Název | Typ | Popis | Výchozí hodnota
 -- | -- | -- | -- | --
 created_at | Vytvořeno dne | timestamp | Datum a čas vytvoření záznamu | "0000-00-00 00:00:00"
 updated_at | Aktualizováno dne | timestamp | Datum a čas poslední aktualizace záznamu | "0000-00-00 00:00:00"
-date_year | Rok dopisu | int | Rok dopisu (např.: 1990, 2001, 2023) | null
-date_month | Měsíc dopisu | int | Měsíc dopisu (1-2 číslice bez nuly před číslem) | null
-date_day | Den dopisu | int | Den dopisu (1-2 číslice bez nuly před číslem) | null
-date_marked | Datum označené v dopise | text | Datum označené v dopise | null
-date_uncertain | Datum je nejisté | tinyint | Příznak, zda je datum nejisté | false
-date_approximate | Datum je přibližné | tinyint | Příznak, zda je datum přibližné | false
-date_inferred | Datum je odvozené | tinyint | Příznak, zda je datum odvozené | false
+date_year | Rok dopisu | int | např.: 1990, 2001, 2023 | null
+date_month | Měsíc dopisu | int | 1-2 číslice bez nuly před číslem. Např.: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | null
+date_day | Den dopisu | int | 1-2 číslice bez nuly před číslem. Např.: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15...n | null
+date_marked | Datum označené v dopise | text | Např.: dne 24. května 1937, v září 1938, 26./ 12. 927, atd | null
+date_uncertain | Datum je nejisté | tinyint | Možné hodnoty: true/false | false
+date_approximate | Datum je přibližné | tinyint | Možné hodnoty: true/false | false
+date_inferred | Datum je odvozené | tinyint | Možné hodnoty: true/false | false
 date_note | Poznámka k datu v dopise | mediumtext | Poznámka k datu v dopise | null
-date_is_range | Datum je uvedené v rozmezí | tinyint | Příznak, zda je datum uvedené v rozmezí | false
-range_year | Rok dopisu - rozmezí | int | Rok dopisu - rozmezí (např.: 1990, 2001, 2023) | null
-range_month | Měsíc dopisu - rozmezí | int | Měsíc dopisu - rozmezí (1-2 číslice bez nuly před číslem) | null
-range_day | Den dopisu - rozmezí | int | Den dopisu - rozmezí (1-2 číslice bez nuly před číslem) | null
-author_inferred | Autor je odvozený | tinyint | Příznak, zda je autor odvozený | false
-author_uncertain | Nejistý autor | tinyint | Určuje, zda je autor nejistý (např. true/false) | false
+date_is_range | Datum je uvedené v rozmezí | tinyint | Možné hodnoty: true/false | false
+range_year | Rok dopisu - rozmezí | int | Např.: 1990, 2001, 2023 | null
+range_month | Měsíc dopisu - rozmezí | int | 1-2 číslice bez nuly před číslem. Např.: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | null
+range_day | Den dopisu - rozmezí | int | 1-2 číslice bez nuly před číslem. Např.: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15...n | null
+author_inferred | Autor je odvozený | tinyint | Možné hodnoty: true/false | false
+author_uncertain | Nejistý autor | tinyint | Možné hodnoty: true/false | false
 author_note | Poznámka autora | mediumtext | Poznámka autora (např. "Poznámka autora") | null
-recipient_inferred | Odvozený příjemce | tinyint | Určuje, zda je příjemce odvozený (např. true/false) | false
-recipient_uncertain | Nejistý příjemce | tinyint | Určuje, zda je příjemce nejistý (např. true/false) | false
+recipient_inferred | Odvozený příjemce | tinyint | Možné hodnoty: true/false | false
+recipient_uncertain | Nejistý příjemce | tinyint | Možné hodnoty: true/false | false
 recipient_notes | Poznámky příjemce | mediumtext | Poznámky příjemce (např. "Poznámky příjemce") | null
-dest_inferred | Odvozené místo určení | tinyint | Určuje, zda je místo určení odvozené (např. true/false) | false
-dest_uncertain | Nejisté místo určení | tinyint | Určuje, zda je místo určení nejisté (např. true/false) | false
-dest_note | Poznámka místa určení | mediumtext | Poznámka místa určení (např. "Poznámka místa určení") | null
-origin_inferred | Odvozené místo odeslání | tinyint | Určuje, zda je místo odeslání odvozené (např. true/false) | false
-origin_uncertain | Nejisté místo odeslání | tinyint | Určuje, zda je místo odeslání nejisté (např. true/false) | false
+dest_inferred | Odvozené místo určení | tinyint | Možné hodnoty: true/false | false
+dest_uncertain | Nejisté místo určení | tinyint | Možné hodnoty: true/false | false
+dest_note | Poznámka místa určení | mediumtext | Poznámka místa určení (např.: "Poznámka místa určení") | null
+origin_inferred | Odvozené místo odeslání | tinyint | Možné hodnoty: true/false | false
+origin_uncertain | Nejisté místo odeslání | tinyint | Možné hodnoty: true/false | false
 origin_note | Poznámka místa odeslání | mediumtext | Poznámka místa odeslání (např. "Poznámka místa odeslání") | null
 people_mentioned | Zmíněné osoby | int/array | ID zmíněných osob (např.: 1304, NEBO [3404,1304]) | null
 copies | Manifestace a uložení | object | Manifestace a uložení | null
