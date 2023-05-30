@@ -1,4 +1,4 @@
-Path for .json files: 
+Cesta pro uložení .json souborů pro import: 
 `/storage/app/imports`
 
 ## Import letters
