@@ -39,7 +39,7 @@ origin_inferred | Odvozené místo odeslání | tinyint | Určuje, zda je místo
 origin_uncertain | Nejisté místo odeslání | tinyint | Určuje, zda je místo odeslání nejisté (např. true/false) | false
 origin_note | Poznámka místa odeslání | mediumtext | Poznámka místa odeslání (např. "Poznámka místa odeslání") | null
 people_mentioned | Zmíněné osoby | int/array | ID zmíněných osob (např.: 1304, NEBO [3404,1304]) | null
-copies | Manifestace a uložení | array | Manifestace a uložení | null
+copies | Manifestace a uložení | object | Manifestace a uložení | null
 copies.ms_manifestation | MS manifestation (EMLO) | text | Možné hodnoty: E = Extract, M = MS Copy, D = MS Draft, ALS = MS Letter, O = Other, P = Printed | null
 copies.type | Typ dokumentu | text | Možné hodnoty: calling card = Navštívenka, greeting card = Přání, invitation card = Pozvánka, letter = Dopis, picture postcard = Pohlednice, postcard = Dopisnice, telegram = Telegram, visiting card = Vizitka | null
 copies.preservation | Uchování | text | Možné hodnoty: carbon copy / copy / draft / original / photocopy | null
@@ -51,7 +51,7 @@ copies.archive | Archiv | longtext | např.: Literární archiv Památníku nár
 copies.collection | Kolekce | longtext | např.: Táborský František | null
 copies.signature | Podpis | longtext | např.: kp - Z. Wirth | null
 copies.location_note | Poznámka o místě | longtext | např.: | null
-related_resources | Související zdroje | array | Související zdroje. | null
+related_resources | Související zdroje | object | Související zdroje. | null
 related_resources.title | Název | longtext | Jméno. | null
 related_resources.link | Odkaz | longtext | URL. | null
 abstract | Abstrakt | object | Abstrakt. | null
@@ -72,7 +72,7 @@ authors_meta | Meta autora a příjemce | array | Meta autora a příjemce. | nu
 authors_meta.id | ID | int | Autor. ID autora (primary keys) (např.: 3404). | null
 authors_meta.marked | Označení | text | Jméno autora použité v dopise | null
 authors_meta.salutation | Oslovení | text | Oslovení příjemce | null
-places_meta | Meta místa odeslání a určení | array | Meta místa odeslání a určení. | null
+places_meta | Meta místa odeslání a určení | object | Meta místa odeslání a určení. | null
 places_meta.id | ID | int | Místo odeslání. ID místa odeslání (primary keys) (např.: 1). | null
 places_meta.type | Typ | text | Typ místa odeslání. Možné hodnoty: origin = Místo odeslání. | null
 places_meta.marked | Označení | text | Jméno použité v dopise | null
