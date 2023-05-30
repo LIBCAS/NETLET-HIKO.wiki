@@ -4,6 +4,9 @@ Path for .json files:
 ## Import letters
 `php artisan hiko:import-letters`
 
+[Stáhnout příklad letter.json (zip)](https://github.com/LIBCAS/hiko/files/11597796/letter.json.zip)
+[Stáhnout příklad letter.csv (zip)](https://github.com/LIBCAS/hiko/files/11597843/letters.csv.zip)
+
 Následující tabulka obsahuje dokumentaci pro vytváření JSON souborů pro import:
 
 Pole | Název | Typ | Popis | Výchozí hodnota
@@ -43,10 +46,10 @@ copies.copy | Typ | text | Možné hodnoty: handwritten = rukopis, typewritten =
 manifestation_notes | Poznámka k manifestaci | longtext | Poznámka k manifestaci (pokud není uvedeno, hodnota by měla být null) | null
 copies.l_number | Číslo dopisu | longtext | Číslo dopisu (pokud není uvedeno číslo dopisu, hodnota by měla být null) | null
 copies.repository | Repozitář | longtext | Repozitář (pokud není uvedeno, hodnota by měla být null) | null
-copies.archive | Archiv | longtext | | null
-copies.collection | Kolekce | longtext | | null
-copies.signature | Podpis | longtext | | null
-copies.location_note | Poznámka o místě | longtext | | null
+copies.archive | Archiv | longtext | např.: Literární archiv Památníku národního písemnictví | null
+copies.collection | Kolekce | longtext | např.: Táborský František | null
+copies.signature | Podpis | longtext | např.: kp - Z. Wirth | null
+copies.location_note | Poznámka o místě | longtext | např.: | null
 related_resources | Související zdroje | array | Související zdroje. | null
 related_resources.title | Název | longtext | Jméno. | null
 related_resources.link | Odkaz | longtext | URL. | null
