@@ -52,33 +52,33 @@ copies.collection | Kolekce | longtext | např.: Táborský František | null
 copies.signature | Podpis | longtext | např.: kp - Z. Wirth | null
 copies.location_note | Poznámka o místě | longtext | | null
 related_resources | Související zdroje | object | Související zdroje. | null
-related_resources.title | Název | longtext | Jméno. | null
-related_resources.link | Odkaz | longtext | URL. | null
-abstract | Abstrakt | object | Abstrakt. | null
-abstract.en | Abstrakt (EN) | longtext | Abstrakt EN. | null
-abstract.cs | Abstrakt (CS) | longtext | Abstrakt CS. | null
-explicit | Explicit | longtext | Explicit. | null
-incipit | Incipit | longtext | Incipit. | null
-history | Historie | longtext | Historie. Vždy null pro import. | null
-copyright | Copyright | text | Copyright. | null
-languages | Jazyky | text | Jazyky. Zadejte názvy jazyků oddělené středníkem v AJ | null
-notes_private | Soukromé poznámky | longtext | Poznámka pro zpracovatele. | null
-notes_public | Veřejné poznámky | longtext | Veřejná poznámka. | null
-status | Status | text | Status. Možné hodnoty: publish = Veřejný dopis, draft = Soukromý dopis. | null 
-keywords | Klíčová slova | array | Klíčová slova. ID klíčových slov (primary keys) (např.: [2,3]). | empty
-l_author | Autor | int | Autor. ID autora (primary key) (např.: 3404). | null
-recipient | Příjemce | int | Příjemce. ID příjemce (primary key) (např.: 1304). | null 
-authors_meta | Meta autora a příjemce | array | Meta autora a příjemce. | null
-authors_meta.id | ID | int | Autor. ID autora (primary keys) (např.: 3404). | null
-authors_meta.marked | Označení | text | Jméno autora použité v dopise | null
-authors_meta.salutation | Oslovení | text | Oslovení příjemce | null
+related_resources.title | Název | longtext | Související zdroje (název) | null
+related_resources.link | Odkaz | longtext | Související zdroje (URL) | null
+abstract | Abstrakt | object | Abstrakt | null
+abstract.en | Abstrakt (EN) | longtext | | null
+abstract.cs | Abstrakt (CS) | longtext | | null
+explicit | Explicit | longtext || null
+incipit | Incipit | longtext | | null
+history | Historie | longtext | Vždy null pro import. | null
+copyright | Copyright | text | | null
+languages | Jazyky | text | Názvy jazyků oddělené středníkem v AJ | null
+notes_private | Soukromé poznámky | longtext | | null
+notes_public | Veřejné poznámky | longtext | | null
+status | Status | text | Status. Možné hodnoty: publish = Veřejný dopis, draft = Soukromý dopis | null 
+keywords | Klíčová slova | array | Klíčová slova. ID klíčových slov (primary keys) (např.: [2,3]) | empty
+l_author | Autor | int | ID autora (primary key). Např.: 3404 | null
+recipient | Příjemce | int | ID příjemce (primary key). Např.: 1304 | null 
+authors_meta | Meta autora a příjemce | array | | null
+authors_meta.id | ID | int | Meta autora (ID autora (primary keys)). Např.: 3404. | null
+authors_meta.marked | Označení | text | Meta autora (Označení autora použité v dopise) | null
+authors_meta.salutation | Oslovení | text | Meta autora (Oslovení autora použité v dopise) | null
 places_meta | Meta místa odeslání a určení | object | Meta místa odeslání a určení. | null
-places_meta.id | ID | int | Místo odeslání. ID místa odeslání (primary keys) (např.: 1). | null
-places_meta.type | Typ | text | Typ místa odeslání. Možné hodnoty: origin = Místo odeslání. | null
-places_meta.marked | Označení | text | Jméno použité v dopise | null
-places_meta.id | ID | int | Místo určení. ID místa určení (primary keys) (např.: 2). | null
-places_meta.type | Typ | text | Typ místa určení. Možné hodnoty: destination = Místo určení. | null
-places_meta.marked | Označení | text | Jméno použité v dopise | null
+places_meta.id | ID | int | Meta místa (Místo odeslání). ID místa odeslání (primary keys). Např.: 1. | null
+places_meta.type | Typ | text | Meta místa (Typ místa odeslání). Možné hodnoty: origin = Místo odeslání. | null
+places_meta.marked | Označení | text | Meta místa (Označení místa odeslání) | null
+places_meta.id | ID | int | Meta místa (Místo určení). ID místa určení (primary keys). Např.: 2. | null
+places_meta.type | Typ | text | Meta místa (Typ místa určení). Možné hodnoty: destination = Místo určení. | null
+places_meta.marked | Označení | text | Meta místa (Označení místa určení) | null
 
 Import keywords 
 `artisan hiko:import-keyword`
