@@ -123,7 +123,7 @@ palladio | Profese / kategorie profese | int | Možné hodnoty: 1 = kategorie pr
 ## Import places
 `php artisan hiko:import-places`
 
-[Stáhnout příklad profession.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610175/place.json.zip)
+[Stáhnout příklad profession.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610290/place.json.zip)
 
 [Stáhnout příklad profession.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610178/place.csv.zip)
 
