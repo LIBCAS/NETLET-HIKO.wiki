@@ -120,7 +120,7 @@ namecz | Název profese (CS) | longtext | | none
 name | Název profese (EN) | longtext | | none
 palladio | Profese / kategorie profese | int | Možné hodnoty: 1 = kategorie profese, 0 = profese. | null
 
-Import places
+## Import places
 `php artisan hiko:import-places`
 
 [Stáhnout příklad profession.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610175/place.json.zip)
