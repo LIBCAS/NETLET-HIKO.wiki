@@ -110,6 +110,10 @@ profession_detailed | Profese | int | ID profese (primární klíč). | null
 ## Import professions
 `php artisan hiko:import-professions`
 
+[Stáhnout příklad profession.json pro import dat](https://github.com/LIBCAS/hiko/files/11610042/profession.json.zip)
+
+[Stáhnout příklad profession.csv pro import dat](https://github.com/LIBCAS/hiko/files/11610053/profession.csv.zip)
+
 Pole | Nazev | Typ | Popis | Výchozí hodnota
 -- | -- | -- | -- | --
 namecz | Název profese (CS) | longtext | | none
