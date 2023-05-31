@@ -135,8 +135,19 @@ note | Poznámka | text | | null
 latitude | Latitude | double | | null
 longitude | Longitude | double | | null
 
-Import keywords 
-`artisan hiko:import-keyword`
+## Import keywords 
+`php artisan hiko:import-keyword`
+
+[Stáhnout příklad keyword.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11614856/keyword.json.zip)
+
+[Stáhnout příklad keyword.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11614858/keyword.csv.zip)
+
+Pole | Nazev | Typ | Popis | Výchozí hodnota
+-- | -- | -- | -- | --
+is_category | Kategorie klíčového slova | int | Možné hodnoty: 1 = kategorie klíčového slova, 0 = klíčové slovo. | null
+namecz | Název klíčového slova (CS) | longtext | | none
+name | Název klíčového slova (EN) | longtext | | none
+categories | Kategorie | int | ID kategorie (primary key) | null
 
 Import users
 `artisan hiko:import-user`
