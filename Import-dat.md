@@ -107,14 +107,20 @@ type | Typ | varchar(255) | Možné hodnoty: person = osoba (Human), institution
 profession_short | Kategorie profesí | int | ID kategorie profesí (primární klíč). | null
 profession_detailed | Profese | int | ID profese (primární klíč). | null
 
+## Import professions
+`php artisan hiko:import-professions`
+
+Pole | Nazev | Typ | Popis | Výchozí hodnota
+-- | -- | -- | -- | --
+namecz | Název profese (CS) | longtext | | none
+name | Název profese (EN) | longtext | | none
+palladio | Profese / kategorie profese | int | Možné hodnoty: 1 = kategorie profese, 0 = profese. | null
+
 Import keywords 
 `artisan hiko:import-keyword`
 
 Import users
 `artisan hiko:import-user`
-
-Import professions
-`artisan hiko:import-professions`
 
 Import places
 `artisan hiko:import-places`
