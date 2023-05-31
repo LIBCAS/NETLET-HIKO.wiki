@@ -127,6 +127,14 @@ palladio | Profese / kategorie profese | int | Možné hodnoty: 1 = kategorie pr
 
 [Stáhnout příklad profession.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610178/place.csv.zip)
 
+Pole | Nazev | Typ | Popis | Výchozí hodnota
+-- | -- | -- | -- | --
+name | Název místa | varchar(255) | v AJ | none
+country | Země | varchar(255) | v AJ | null
+note | Poznámka | text | | null
+latitude | Latitude | double | | null
+longitude | Longitude | double | | null
+
 Import keywords 
 `artisan hiko:import-keyword`
 
