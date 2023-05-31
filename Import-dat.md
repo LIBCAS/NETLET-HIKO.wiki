@@ -120,14 +120,13 @@ namecz | Název profese (CS) | longtext | | none
 name | Název profese (EN) | longtext | | none
 palladio | Profese / kategorie profese | int | Možné hodnoty: 1 = kategorie profese, 0 = profese. | null
 
+
+
 Import keywords 
 `artisan hiko:import-keyword`
 
 Import users
 `artisan hiko:import-user`
-
-Import places
-`artisan hiko:import-places`
 
 Import media
 `artisan hiko:import-media`
