@@ -70,7 +70,7 @@ l_author | Autor | int | ID autora (primary key). Např.: 3404 | null
 recipient | Příjemce | int | ID příjemce (primary key). Např.: 1304 | null 
 authors_meta | Meta autora a příjemce | object | | null
 authors_meta.id | ID | int | Meta autora (ID autora (primary keys)). Např.: 3404. | null
-authors_meta.marked | Označení | text | Meta autora (Označení autora použité v dopise) | null
+authors_meta.marked | Označení (jméno použité v dopise) | text | Meta autora (Označení autora použité v dopise) | null
 authors_meta.salutation | Oslovení | text | Meta autora (Oslovení autora použité v dopise) | null
 places_meta | Meta místa odeslání a určení | object | Meta místa odeslání a určení. | null
 places_meta.id | ID | int | Meta místa (Místo odeslání). ID místa odeslání (primary keys). Např.: 1. | null
