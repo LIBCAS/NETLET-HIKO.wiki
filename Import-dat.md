@@ -6,7 +6,7 @@ Cesta pro uložení .json souborů pro import:
 
 [Stáhnout příklad letter.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11597796/letter.json.zip)
 
-[Stáhnout příklad letter.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11597843/letters.csv.zip)
+[Stáhnout příklad letter.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11684536/letter.csv.zip)
 
 Následující tabulka obsahuje dokumentaci pro vytváření JSON souborů pro import dopisu:
 
@@ -85,7 +85,7 @@ places_meta.marked | Označení | text | Meta místa (Označení místa určení
 
 [Stáhnout příklad person.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11598451/person.json.zip)
 
-[Stáhnout příklad person.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11598461/person.csv.zip)
+[Stáhnout příklad person.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11684543/person.csv.zip)
 
 Následující tabulka obsahuje dokumentaci pro vytváření JSON souborů pro import lidé a instituce:
 
@@ -112,7 +112,7 @@ profession_detailed | Profese | int | ID profese (primární klíč). | null
 
 [Stáhnout příklad profession.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610042/profession.json.zip)
 
-[Stáhnout příklad profession.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610053/profession.csv.zip)
+[Stáhnout příklad profession.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11684552/profession.csv.zip)
 
 Pole | Nazev | Typ | Popis | Výchozí hodnota
 -- | -- | -- | -- | --
@@ -125,7 +125,7 @@ palladio | Profese / kategorie profese | int | Možné hodnoty: 1 = kategorie pr
 
 [Stáhnout příklad profession.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610290/place.json.zip)
 
-[Stáhnout příklad profession.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610178/place.csv.zip)
+[Stáhnout příklad profession.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11684570/place.csv.zip)
 
 Pole | Nazev | Typ | Popis | Výchozí hodnota
 -- | -- | -- | -- | --
@@ -140,7 +140,7 @@ longitude | Longitude | double | | null
 
 [Stáhnout příklad keyword.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11614856/keyword.json.zip)
 
-[Stáhnout příklad keyword.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11614858/keyword.csv.zip)
+[Stáhnout příklad keyword.csv pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11684585/keyword.csv.zip)
 
 Pole | Nazev | Typ | Popis | Výchozí hodnota
 -- | -- | -- | -- | --
@@ -149,11 +149,8 @@ namecz | Název klíčového slova (CS) | longtext | | none
 name | Název klíčového slova (EN) | longtext | | none
 categories | Kategorie | int | ID kategorie (primary key) | null
 
-Import users
-`artisan hiko:import-user`
+## Import users
+`php artisan hiko:import-user`
 
-Import media
-`artisan hiko:import-media`
-
-Regenerate locations 
-`artisan hiko:regenerate-locations`
+## Import media
+`php artisan hiko:import-media`
