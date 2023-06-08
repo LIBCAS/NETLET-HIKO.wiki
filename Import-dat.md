@@ -100,7 +100,7 @@ birth_year | Rok narození | varchar(255) | Datum narození osoby. Např.: 1990,
 death_year | Rok úmrtí | varchar(255) | Datum úmrtí osoby. Např.: 1990, 2001, 2023. | null
 note | Poznámka | text | Textová poznámka. | null
 viaf_id | VIAF ID | varchar(255) | Identifikační číslo VIAF. | null
-nationality | Národnost | varchar(255) | Národnost osoby. | null
+nationality | Národnost | varchar(255) | Národnost osoby. v AJ| null
 alternative_names | Alternativní jména | longtext | Alternativní jména oddělená středníkem. | null
 gender | Pohlaví | varchar(255) | Možné hodnoty: M = muž (male), F = žena (female). | null
 type | Typ | varchar(255) | Možné hodnoty: person = osoba (Human), institution = instituce (Institution). | null
