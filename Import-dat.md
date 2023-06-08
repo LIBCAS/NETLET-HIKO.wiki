@@ -49,8 +49,8 @@ copies.l_number | Číslo dopisu | longtext | Číslo dopisu (pokud není uveden
 copies.repository | Repozitář | longtext | Repozitář (pokud není uvedeno, hodnota by měla být null) | null
 copies.archive | Archiv | longtext | např.: Literární archiv Památníku národního písemnictví | null
 copies.collection | Kolekce | longtext | např.: Táborský František | null
-copies.signature | Podpis | longtext | např.: kp - Z. Wirth | null
-copies.location_note | Poznámka o místě | longtext | | null
+copies.signature | Podpis (Signatura) | longtext | např.: kp - Z. Wirth | null
+copies.location_note | Poznámka k uložení | longtext | | null
 related_resources | Související zdroje | object | Související zdroje. | null
 related_resources.title | Název | longtext | Související zdroje (název) | null
 related_resources.link | Odkaz | longtext | Související zdroje (URL) | null
