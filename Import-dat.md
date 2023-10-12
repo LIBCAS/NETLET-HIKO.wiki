@@ -2,7 +2,8 @@ Cesta pro uložení .json souborů pro import:
 `/storage/app/imports`
 
 ## Import letters
-`php artisan hiko:import-letters`
+`php artisan hiko:import-letters subdomain`
+např: `php artisan hiko:import-letters kalivoda`
 
 [Stáhnout příklad letter.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11597796/letter.json.zip)
 
@@ -81,7 +82,8 @@ places_meta.type | Typ | text | Meta místa (Typ místa určení). Možné hodno
 places_meta.marked | Označení | text | Meta místa (Označení místa určení) | null
 
 ## Import identities
-`php artisan hiko:import-identities`
+`php artisan hiko:import-identities subdomain`
+např: `php artisan hiko:import-identities kalivoda`
 
 [Stáhnout příklad person.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11598451/person.json.zip)
 
@@ -108,7 +110,8 @@ profession_short | Kategorie profesí | int | ID kategorie profesí (primární 
 profession_detailed | Profese | int | ID profese (primární klíč). | null
 
 ## Import professions
-`php artisan hiko:import-professions`
+`php artisan hiko:import-professions subdomain`
+např: `php artisan hiko:import-professions kalivoda`
 
 [Stáhnout příklad profession.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610042/profession.json.zip)
 
@@ -121,7 +124,8 @@ name | Název profese (EN) | longtext | | none
 palladio | Profese / kategorie profese | int | Možné hodnoty: 1 = kategorie profese, 0 = profese. | null
 
 ## Import places
-`php artisan hiko:import-places`
+`php artisan hiko:import-places subdomain`
+např: `php artisan hiko:import-places kalivoda`
 
 [Stáhnout příklad profession.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11610290/place.json.zip)
 
@@ -136,7 +140,8 @@ latitude | Latitude | double | | null
 longitude | Longitude | double | | null
 
 ## Import keywords 
-`php artisan hiko:import-keyword`
+`php artisan hiko:import-keyword subdomain`
+např: `php artisan hiko:import-keyword kalivoda`
 
 [Stáhnout příklad keyword.json pro import dat (zip)](https://github.com/LIBCAS/hiko/files/11614856/keyword.json.zip)
 
@@ -150,7 +155,9 @@ name | Název klíčového slova (EN) | longtext | | none
 categories | Kategorie | int | ID kategorie (primary key) | null
 
 ## Import users
-`php artisan hiko:import-user`
+`php artisan hiko:import-user subdomain`
+např: `php artisan hiko:import-user kalivoda`
 
 ## Import media
-`php artisan hiko:import-media`
+`php artisan hiko:import-media subdomain`
+např: `php artisan hiko:import-media kalivoda`
