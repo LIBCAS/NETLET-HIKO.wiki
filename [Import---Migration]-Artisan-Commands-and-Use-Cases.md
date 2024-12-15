@@ -1,5 +1,3 @@
-# [Import / Migration] Artisan Commands and Use Cases
-
 This document outlines the Artisan commands available in the HIKO project and provides use-cases for each command.
 
 ---
