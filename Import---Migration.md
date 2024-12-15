@@ -99,7 +99,7 @@ HIKO provides several Artisan commands to import various data types into tenant-
 
 **Description:** Runs a custom migration that allows you to perform all actions.
 
-**Usage:** `php artisan migrate --path="database/migrations/create_migration.php"`
+**Usage:** `php artisan migrate --path="database/migrations/create_migration.php`
 
 The migration will ask you to choose one of these options:
 
