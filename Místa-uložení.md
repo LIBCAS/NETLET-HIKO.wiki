@@ -1,1 +1,0 @@
-Lze vyplnit pouze název, slouží při vkládání dopisů pouze jako nápověda, místa uložení pak nejsou s dopisy propojené.

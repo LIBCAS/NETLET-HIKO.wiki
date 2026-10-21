@@ -1,1 +1,0 @@
-Klíčová slova můžou mít přiřazenou jednu kategorii.
