@@ -2,7 +2,7 @@
 
 **Začínáme / Overview**
 
-- [Co je NETLET HIKO](Understanding-NETLET HIKO)
+- [Co je HIKO](Understanding-HIKO)
 - [Tenanty a sdílená data](Tenants-and-shared-data)
 - [Základní pojmy a slovníček](Core-concepts)
 - [Typický pracovní postup](Research-workflow)
