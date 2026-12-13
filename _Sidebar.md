@@ -1,8 +1,8 @@
-[HIKO — Home](Home)
+[NETLET HIKO — Home](Home)
 
 **Začínáme / Overview**
 
-- [Co je HIKO](Understanding-HIKO)
+- [Co je NETLET HIKO](Understanding-NETLET HIKO)
 - [Tenanty a sdílená data](Tenants-and-shared-data)
 - [Základní pojmy a slovníček](Core-concepts)
 - [Typický pracovní postup](Research-workflow)
