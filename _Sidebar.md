@@ -1,4 +1,4 @@
-[NETLET HIKO — Home](Home)
+[NETLET-HIKO — Home](Home)
 
 **Začínáme / Overview**
 
