@@ -6,6 +6,6 @@ Tenant je samostatný pracovní prostor týmu nebo výzkumného souboru. Poznát
 
 Globální změna může ovlivnit práci ostatních týmů. Neprovádějte proto opravu společného záznamu jen proto, aby odpovídal jedné edici, pokud by tím přestal odpovídat ostatním pramenům. Odlišné badatelské interpretace osob lze ponechat v lokálních identitách propojených se společnou identitou.
 
-Technicky HIKO používá jednu databázi. Lokální tabulky mají prefix tenanta, například `brezina__letters`; společné tabulky například `global_places` prefix nemají. To je implementační detail, nikoli důvod považovat data jiných tenantů za volně upravitelná.
+Technicky NETLET HIKO používá jednu databázi. Lokální tabulky mají prefix tenanta, například `brezina__letters`; společné tabulky například `global_places` prefix nemají. To je implementační detail, nikoli důvod považovat data jiných tenantů za volně upravitelná.
 
 Viz [lokální a globální záznamy](Local-and-global-records), [přístupy](Access-and-collaboration) a [technická architektura](Developer-database-tenancy).
